@@ -1,0 +1,6 @@
+{
+  "name": "Khoroch Tracker",
+  "description": "Smart bilingual Bengali & English expense manager with liquid glass themes, auto payment detection, interactive charts, smart tools, and local CSV/JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
