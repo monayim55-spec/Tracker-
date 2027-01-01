@@ -35,8 +35,8 @@ jobs:
         with:
           packages: platform-tools
 
-      - name: Install Android 37 SDK platform
-        run: sdkmanager "platforms;android-37"
+      - name: Install Android 37 preview SDK platform
+        run: sdkmanager --channel=3 "platforms;android-37"
 
       - name: Build debug APK
         run: ./gradlew --no-daemon assembleDebug
